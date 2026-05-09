@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="header-container">
+    <a routerLink="/" class="logo">AutoMarket</a>
+
+    <nav class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        Home
+      </a>
+
+      <a routerLink="/cart" routerLinkActive="active" class="cart-link">
+        Cart
+        <span class="cart-badge" *ngIf="getCartCount() > 0">
+          {{ getCartCount() }}
+        </span>
+      </a>
+    </nav>
+  </div>
+</header>

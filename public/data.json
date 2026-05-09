@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Mercedes-AMG GT",
+    "brand": "Mercedes",
+    "year": 2023,
+    "price": 118000,
+    "color": "Yellow",
+    "url": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80",
+    "description": "A luxury performance sports car with aggressive styling and powerful AMG engineering."
+  },
+  {
+    "id": 2,
+    "name": "Mercedes C-Class",
+    "brand": "Mercedes",
+    "year": 2024,
+    "price": 53000,
+    "color": "Black",
+    "url": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80",
+    "description": "A premium sedan with elegant design, advanced comfort, and modern technology."
+  },
+  {
+    "id": 3,
+    "name": "Mercedes G-Class",
+    "brand": "Mercedes",
+    "year": 2023,
+    "price": 145000,
+    "color": "White",
+    "url": "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?auto=format&fit=crop&w=1200&q=80",
+    "description": "An iconic luxury SUV with off-road capability and a bold road presence."
+  },
+  {
+    "id": 4,
+    "name": "BMW 3 Series",
+    "brand": "BMW",
+    "year": 2022,
+    "price": 42000,
+    "color": "White",
+    "url": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80",
+    "description": "A sporty luxury sedan with premium comfort and excellent driving performance."
+  },
+  {
+    "id": 5,
+    "name": "BMW M4",
+    "brand": "BMW",
+    "year": 2023,
+    "price": 78000,
+    "color": "Blue",
+    "url": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80",
+    "description": "A high-performance coupe designed for speed, style, and excitement."
+  },
+  {
+    "id": 6,
+    "name": "Tesla Model 3",
+    "brand": "Tesla",
+    "year": 2024,
+    "price": 39000,
+    "color": "White",
+    "url": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1200&q=80",
+    "description": "An electric sedan with long range, fast acceleration, and smart technology."
+  },
+  {
+    "id": 7,
+    "name": "Tesla Model S",
+    "brand": "Tesla",
+    "year": 2024,
+    "price": 82000,
+    "color": "Red",
+    "url": "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1200&q=80",
+    "description": "A premium electric vehicle with luxury features and impressive performance."
+  },
+  {
+    "id": 8,
+    "name": "Audi A4",
+    "brand": "Audi",
+    "year": 2022,
+    "price": 38000,
+    "color": "Gray",
+    "url": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80",
+    "description": "A stylish sedan with advanced technology, comfort, and smooth handling."
+  },
+  {
+    "id": 9,
+    "name": "Audi Q8",
+    "brand": "Audi",
+    "year": 2023,
+    "price": 76000,
+    "color": "Black",
+    "url": "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=1200&q=80",
+    "description": "A luxury SUV combining power, elegance, and everyday practicality."
+  },
+  {
+    "id": 10,
+    "name": "Toyota Corolla",
+    "brand": "Toyota",
+    "year": 2023,
+    "price": 24000,
+    "color": "White",
+    "url": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=1200&q=80",
+    "description": "A reliable and fuel-efficient sedan, perfect for daily driving."
+  },
+  {
+    "id": 11,
+    "name": "Toyota Land Cruiser",
+    "brand": "Toyota",
+    "year": 2023,
+    "price": 87000,
+    "color": "Silver",
+    "url": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=80",
+    "description": "A powerful SUV known for durability, comfort, and off-road strength."
+  },
+  {
+    "id": 12,
+    "name": "Ford Mustang",
+    "brand": "Ford",
+    "year": 2021,
+    "price": 45000,
+    "color": "Blue",
+    "url": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+    "description": "A powerful sports car with iconic design and exciting performance."
+  },
+  {
+    "id": 13,
+    "name": "Hyundai Tucson",
+    "brand": "Hyundai",
+    "year": 2023,
+    "price": 31000,
+    "color": "Silver",
+    "url": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1200&q=80",
+    "description": "A comfortable SUV with a spacious interior and excellent safety features."
+  },
+  {
+    "id": 14,
+    "name": "Kia Sportage",
+    "brand": "Kia",
+    "year": 2024,
+    "price": 33000,
+    "color": "Green",
+    "url": "https://images.unsplash.com/photo-1583267746897-2cf415887172?auto=format&fit=crop&w=1200&q=80",
+    "description": "A modern SUV with a practical design, comfort, and useful technology."
+  },
+  {
+    "id": 15,
+    "name": "Porsche 911",
+    "brand": "Porsche",
+    "year": 2023,
+    "price": 122000,
+    "color": "Red",
+    "url": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+    "description": "A legendary sports car with precise handling and timeless design."
+  }
+]

@@ -1,0 +1,116 @@
+<section class="cart-page">
+  <div class="cart-header">
+    <div>
+      <span class="page-badge">Shopping Cart</span>
+      <h1>Your Selected Cars</h1>
+      <p>Review your selected vehicles and complete your checkout information.</p>
+    </div>
+
+    <a routerLink="/" class="continue-link">Continue Shopping</a>
+  </div>
+
+  <div class="empty-cart" *ngIf="cartItems.length === 0">
+    <h2>Your cart is empty</h2>
+    <p>Start exploring our premium car collection and add your favorite vehicles.</p>
+    <a routerLink="/">Browse Cars</a>
+  </div>
+
+  <div class="cart-layout" *ngIf="cartItems.length > 0">
+    <div class="cart-items">
+      <article class="cart-item" *ngFor="let item of cartItems">
+        <img [src]="item.product.url" [alt]="item.product.name">
+
+        <div class="item-info">
+          <h3>{{ item.product.name }}</h3>
+          <p>{{ item.product.brand }} • {{ item.product.year }} • {{ item.product.color }}</p>
+          <strong>${{ item.product.price }}</strong>
+        </div>
+
+        <div class="item-actions">
+          <label>Qty</label>
+          <select
+            [ngModel]="item.quantity"
+            (ngModelChange)="updateQuantity(item.product.id, $event)">
+            <option [value]="1">1</option>
+            <option [value]="2">2</option>
+            <option [value]="3">3</option>
+            <option [value]="4">4</option>
+            <option [value]="5">5</option>
+          </select>
+
+          <button type="button" (click)="removeItem(item.product.id)">
+            Remove
+          </button>
+        </div>
+      </article>
+    </div>
+
+    <aside class="checkout-card">
+      <h2>Checkout</h2>
+
+      <div class="total-row">
+        <span>Total</span>
+        <strong>${{ getTotal() }}</strong>
+      </div>
+
+      <form #checkoutForm="ngForm" (ngSubmit)="submitOrder()">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input
+            id="fullName"
+            name="fullName"
+            type="text"
+            required
+            minlength="3"
+            [(ngModel)]="fullName"
+            #nameInput="ngModel">
+
+          <small *ngIf="nameInput.invalid && nameInput.touched">
+            Name must be at least 3 characters.
+          </small>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address</label>
+          <input
+            id="address"
+            name="address"
+            type="text"
+            required
+            minlength="6"
+            [(ngModel)]="address"
+            #addressInput="ngModel">
+
+          <small *ngIf="addressInput.invalid && addressInput.touched">
+            Address must be at least 6 characters.
+          </small>
+        </div>
+
+        <div class="form-group">
+          <label for="cardNumber">Payment Card</label>
+          <input
+            id="cardNumber"
+            name="cardNumber"
+            type="text"
+            required
+            minlength="8"
+            maxlength="16"
+            pattern="[0-9]*"
+            [(ngModel)]="cardNumber"
+            #cardInput="ngModel">
+
+          <small *ngIf="cardInput.invalid && cardInput.touched">
+            Card number must be 8–16 digits (numbers only).
+          </small>
+        </div>
+
+        <button
+          class="checkout-btn"
+          type="submit"
+          [disabled]="checkoutForm.invalid">
+          Complete Order
+        </button>
+      </form>
+    </aside>
+  </div>
+</section>

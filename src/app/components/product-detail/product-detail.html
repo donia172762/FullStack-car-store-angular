@@ -1,0 +1,87 @@
+<section class="loading-box" *ngIf="isLoading">
+  <h2>Loading car details...</h2>
+</section>
+
+<section class="details-page" *ngIf="!isLoading && product; else notFound">
+  <div class="details-card">
+    <div class="details-image">
+      <img [src]="product.url" [alt]="product.name">
+    </div>
+
+    <div class="details-content">
+      <span class="brand-badge">{{ product.brand }}</span>
+
+      <h1>{{ product.name }}</h1>
+
+      <p class="meta">
+        {{ product.year }} • {{ product.color }} • Premium Collection
+      </p>
+
+      <p class="price">
+        ${{ product.price | number }}
+      </p>
+
+      <p class="description">
+        {{ product.description }}
+      </p>
+
+      <div class="specs-grid">
+        <div class="spec-box">
+          <span>Brand</span>
+          <strong>{{ product.brand }}</strong>
+        </div>
+
+        <div class="spec-box">
+          <span>Year</span>
+          <strong>{{ product.year }}</strong>
+        </div>
+
+        <div class="spec-box">
+          <span>Color</span>
+          <strong>{{ product.color }}</strong>
+        </div>
+
+        <div class="spec-box">
+          <span>Status</span>
+          <strong>Available</strong>
+        </div>
+      </div>
+
+      <div class="purchase-box">
+        <div class="quantity-box">
+          <label for="quantity">Quantity</label>
+
+          <select id="quantity" [(ngModel)]="quantity">
+            <option [value]="1">1</option>
+            <option [value]="2">2</option>
+            <option [value]="3">3</option>
+            <option [value]="4">4</option>
+            <option [value]="5">5</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="add-btn" (click)="addToCart()">
+            Add to Cart
+          </button>
+
+          <a routerLink="/cart" class="cart-btn">
+            Go to Cart
+          </a>
+
+          <a routerLink="/" class="back-btn">
+            Back to Cars
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<ng-template #notFound>
+  <section class="not-found" *ngIf="!isLoading">
+    <h2>Car not found</h2>
+    <p>The car you are looking for is not available.</p>
+    <a routerLink="/">Back to Cars</a>
+  </section>
+</ng-template>

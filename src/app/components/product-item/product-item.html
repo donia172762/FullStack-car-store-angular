@@ -1,0 +1,45 @@
+<article class="product-card">
+  <div class="image-wrapper">
+    <img [src]="product.url" [alt]="product.name">
+  </div>
+
+  <div class="product-info">
+    <div class="top-meta">
+      <span class="brand-chip">{{ product.brand }}</span>
+      <span class="year-chip">{{ product.year }}</span>
+    </div>
+
+    <h3>{{ product.name }}</h3>
+
+    <p class="color">Color: {{ product.color }}</p>
+
+    <p class="description-short">
+      {{ product.description }}
+    </p>
+
+    <div class="bottom-block">
+      <p class="price">${{ product.price }}</p>
+
+      <div class="quantity-row">
+        <label for="qty-{{ product.id }}">Qty</label>
+        <select id="qty-{{ product.id }}" [(ngModel)]="quantity">
+          <option [value]="1">1</option>
+          <option [value]="2">2</option>
+          <option [value]="3">3</option>
+          <option [value]="4">4</option>
+          <option [value]="5">5</option>
+        </select>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="add-btn" (click)="addToCart()">
+          Add to Cart
+        </button>
+
+        <a class="details-btn" [routerLink]="['/products', product.id]">
+  View Details
+</a>
+      </div>
+    </div>
+  </div>
+</article>

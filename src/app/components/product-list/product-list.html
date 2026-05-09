@@ -1,0 +1,55 @@
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">Premium Automotive Marketplace</span>
+    <h1>Drive Luxury. Choose Confidence.</h1>
+    <p>
+      Explore elite performance cars, premium SUVs, and luxury sedans from the
+      world’s most iconic brands.
+    </p>
+  </div>
+</section>
+
+<section class="brand-filter-section">
+  <div class="section-header">
+    <div>
+      <h2>Browse by Brand</h2>
+      <p>Filter your collection and discover your next dream car.</p>
+    </div>
+
+    <div class="cars-count">
+      {{ filteredProducts.length }} cars
+    </div>
+  </div>
+
+  <div class="brand-buttons">
+    <button
+      *ngFor="let brand of brands"
+      type="button"
+      [class.active]="selectedBrand === brand"
+      [class.mercedes]="brand === 'Mercedes'"
+      (click)="filterByBrand(brand)">
+      {{ brand }}
+    </button>
+  </div>
+</section>
+
+<section class="products-section">
+  <div class="section-header products-header">
+    <div>
+      <h2>
+        {{ selectedBrand === 'All' ? 'Featured Cars' : selectedBrand + ' Collection' }}
+      </h2>
+      <p>
+        Hand-picked cars with premium styling, comfort, and performance.
+      </p>
+    </div>
+  </div>
+
+  <div class="products-container">
+    <app-product-item
+      *ngFor="let product of filteredProducts"
+      [product]="product"
+      (addedToCart)="onAddedToCart($event)">
+    </app-product-item>
+  </div>
+</section>
